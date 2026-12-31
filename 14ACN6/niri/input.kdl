@@ -1,0 +1,14 @@
+input {
+  keyboard {
+    xkb {
+      layout "us,ru"
+      // variant ",dvorak"
+      options "compose:ralt,ctrl:nocaps"
+    }
+    track-layout "window"
+    numlock
+    repeat-delay 250
+    repeat-rate 40
+  }
+  focus-follows-mouse max-scroll-amount="0%"
+}

@@ -1,0 +1,31 @@
+gestures {
+  hot-corners {
+    off
+  }
+}
+
+cursor {
+  xcursor-theme "Catppuccin-Frappe-Dark-Cursors"
+  xcursor-size 24
+}
+
+layer-rule {
+    match namespace="^quickshell$"
+    place-within-backdrop true
+}
+
+overview {
+    workspace-shadow {
+        off
+    }
+}
+
+debug {
+    honor-xdg-activation-with-invalid-serial
+}
+
+prefer-no-csd
+
+hotkey-overlay {
+    skip-at-startup
+}
